@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Spacer: pushes the whole settings list down a bit -->
+    <Preference
+        android:key="eye_care_spacer"
+        android:selectable="false"
+        android:layout_height="24dp"
+        android:iconSpaceReserved="false" />
+
+    <SwitchPreferenceCompat
+        android:layout_height="match_parent"
+        android:defaultValue="true"
+        android:key="eye_care_enabled"
+        android:summary="定时提醒休息与远眺"
+        android:title="开启护眼提醒" />
+
+    <ListPreference
+        android:key="eye_care_interval_minutes"
+        android:title="提醒间隔"
+        android:defaultValue="20"
+        android:entries="@array/eye_care_interval_entries"
+        android:entryValues="@array/eye_care_interval_values" />
+
+    <PreferenceCategory
+        android:title="免打扰时间"
+        android:summary="在该时间段内不推送提醒">
+
+        <ListPreference
+            android:key="eye_care_dnd_start_hour"
+            android:title="开始时间"
+            android:defaultValue="22"
+            android:entries="@array/eye_care_hour_entries"
+            android:entryValues="@array/eye_care_hour_values" />
+
+        <ListPreference
+            android:key="eye_care_dnd_end_hour"
+            android:title="结束时间"
+            android:defaultValue="8"
+            android:entries="@array/eye_care_hour_entries"
+            android:entryValues="@array/eye_care_hour_values" />
+
+    </PreferenceCategory>
+
+    <Preference
+        android:key="eye_care_test_now"
+        android:title="立即测试提醒"
+        android:summary="马上发一条测试通知" />
+
+</PreferenceScreen>

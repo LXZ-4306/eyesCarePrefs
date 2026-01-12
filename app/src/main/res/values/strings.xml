@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">My Application876000</string>
+
+    <!-- Face Detection Strings -->
+    <string name="face_detection_initializing">初始化中…</string>
+    <string name="open_face_detection">打开人脸识别(检测)</string>
+    <string name="face_detection_need_camera">需要相机权限才能进行人脸检测</string>
+    <string name="face_detection_failed">检测失败：%1$s</string>
+    <string name="face_detection_faces">检测到人脸：%1$d</string>
+    <string name="face_detection_tracked">（跟踪中：%1$d）</string>
+    <string name="face_detection_ratio">靠近程度(人脸宽/画面宽)：%1$.2f</string>
+
+    <!-- Eye-care warning when user is too close to the screen -->
+    <string name="eye_too_close_warning">离屏幕太近了！请后退一些，放松眼睛。</string>
+    <string name="too_close_detail">靠近程度：%1$s（阈值 0.75）</string>
+
+    <!-- Foreground monitoring service notification -->
+    <string name="eye_care_monitoring_title">护眼后台监测已开启</string>
+    <string name="eye_care_monitoring_text">正在检测与屏幕距离，过近会提醒并震动</string>
+</resources>
